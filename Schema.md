@@ -1,91 +1,19 @@
-users
-column_name	data_type	details
-id	integer	not null, primary key
-email	string	not null, index, unique
-fname	string	not null
-lname	string	not null
-img_url	string	
-password_digest	string	not null
-session_token	string	not null, index, unique
-created_at	datetime	not null
-updated_at	datetime	not null
-index on email unique: true
-index on session_token unique: true
-spots
-column_name	data_type	details
-id	integer	not null, primary key
-host_id	integer	not null, foreign key
-name	string	not null
-type	string	not null
-rate	integer	not null
-num_guests	integer	not null
-num_beds	integer	not null
-num_baths	integer	not null
-img_url	string	
-description	text	
-city	string	not null, index
-address	string	not null, index, unique
-lat	float	not null
-lng	float	not null
-created_at	datetime	not null
-updated_at	datetime	not null
-host_id points to user
-index on city
-index on address unique: true
-amenities
-column_name	data_type	details
-id	integer	not null, primary key
-type	string	not null
-img_url	string	not null
-booking_features
-column_name	data_type	details
-id	integer	not null, primary key
-spot_id	integer	not null, foreign key
-amenity_id	integer	not null, foreign key
-spot_id points to spot
-amenity_id points to amenity
-bookings
-column_name	data_type	details
-id	integer	not null, primary key
-spot_id	integer	not null, foreign key
-guest_id	integer	not null, foreign key
-host_id	integer	not null, foreign key
-check_in	datetime	not null
-check_out	datetime	not null
-num_guests	integer	not null
-total_rate	integer	not null
-status	string	not null
-created_at	datetime	not null
-updated_at	datetime	not null
-spot_id points to spot
-guest_id points to user
-host_id points to user
-reviews
-column_name	data_type	details
-id	integer	not null, primary key
-spot_id	integer	not null, foreign key
-guest_id	integer	not null, foreign key
-body	text	not null
-rating	integer	not null
-created_at	datetime	not null
-updated_at	datetime	not null
-spot_id points to spot
-guest_id points to user
-images
-column_name	data_type	details
-id	integer	not null, primary key
-spot_id	string	not null
-img_url	string	not null
-created_at	datetime	not null
-updated_at	datetime	not null
-spot_id points to spot
-messages
-column_name	data_type	details
-id	integer	not null, primary key
-booking_id	integer	not null, foreign key
-sender_id	integer	not null, foreign key
-body	text	not null
-created_at	datetime	not null
-updated_at	datetime	not null
-booking_id points to booking
-sender_id points to user
+schema: 
+
+Users:
+email, fname, lname, sessiont_token, password_digest, timestamps
+session_token, email, username, unique - true
+
+
+spots:
+Title, host_id, price, lat, long, description, address, num_bedrooms, num_beds, num_guest, type
+Address, -unique true
+Host_id 
+
+Bookings:
+spot_id, owner_id, guest_id, num_guest, start_date, end_date
+guest_id, owner_id, spot_id 
+
+
+Reviews:
+spot_id, user_id, body, rating, 
