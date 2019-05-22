@@ -54,7 +54,7 @@
         lat: 55489,
         long: 5659,
         description: "The Joshua Tree House is a two bed two bath 1949 hacienda located 10 minutes from the west 
- entrance of Joshua Tree National Park in Joshua Tree, CA. ",
+        entrance of Joshua Tree National Park in Joshua Tree, CA. ",
         address: "1502, 5th St, Twentynine Palms, CA 92278",
         num_bedrooms: 2,
         num_beds: 4,
