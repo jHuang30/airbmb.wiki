@@ -31,7 +31,6 @@
         fname: "Jaden",
         lname: "Soisan",
       },
-    },
 
     spots: {
       1: {
