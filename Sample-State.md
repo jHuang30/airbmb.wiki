@@ -122,3 +122,4 @@
 
     session: { currentUserId: 2 },
   }
+}}
