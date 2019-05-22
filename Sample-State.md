@@ -121,4 +121,3 @@ I LIVE NEXT DOOR AND SECURITY WILL LET ME KNOW RIGHT AWAY. ",
 
     session: { currentUserId: 2 },
   }
-}
