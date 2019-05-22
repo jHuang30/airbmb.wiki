@@ -1,20 +1,72 @@
-to be finished. 
 
-schema: 
+# Database Schema  
+## Users  
+|Column|Type|Details|
+|---|:-:|---|
+|id|integer|not null, primary key|
+|email|string|not null, indexed, unique|
+|fname|string|not null|
+|lname|string|not null|
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|  
 
-Users:
-email, fname, lname, sessiont_token, password_digest, timestamps
-session_token, email, username, unique - true
+* index on `email, unique: true`  
+* index on `session_token, unique: true`  
+
+## Spots
+|Column|Type|Details|
+|---|:-:|---|
+|id|integer|not null, primary key|
+|title|string|not null|
+|host_id|integer|not null, foreign key|
+|price|integer||
+|lat|float|not null|
+|long|float|not null|
+|description|text|not null|
+|address|text|not null|
+|num_bedrooms|integer|not null|
+|num_beds|integer|not null|
+|num_guest|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|  
+
+* `host_id` refers to `users`  
+* `icon_url` defaults to first letter of `name`
+
+## Bookings
+|Column|Type|Details|
+|---|:-:|---|
+|id|integer|not null, primary key|
+|spot_id|integer|not null, foreign key|
+|owner_id|integer|not null, foreign key|
+|guest_id|integer|not null, foreign key|
+|num_guest|integer|not null|
+|start_date|datetime|not null |
+|end_date|datetime|not null |
+|created_at|datetime|not null|
+|updated_at|datetime|not null|  
+
+* `spot_id` refers to `spot`
+* `owner_id` refers to `user`
+* `guest_id` refers to `user`
+
+## Reviews
+|Column|Type|Details|
+|---|:-:|---|
+|id|integer|not null, primary key|
+|spot_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key|
+|body|text|not null|
+|rating|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|  
+ 
+* `spot_id` refers to `spot`
+* `user_id` refers to `user`
 
 
-spots:
-Title, host_id, price, lat, long, description, address, num_bedrooms, num_beds, num_guest, type
-Address, -unique true
-Host_id 
-
-Bookings:
-spot_id, owner_id, guest_id, num_guest, start_date, end_date
-guest_id, owner_id, spot_id 
 
 
 Reviews:
