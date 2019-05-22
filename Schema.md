@@ -15,5 +15,11 @@ spot_id, owner_id, guest_id, num_guest, start_date, end_date
 guest_id, owner_id, spot_id 
 
 
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+
 Reviews:
 spot_id, user_id, body, rating, 
