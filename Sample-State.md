@@ -77,53 +77,48 @@ I LIVE NEXT DOOR AND SECURITY WILL LET ME KNOW RIGHT AWAY. ",
     bookings: {
       1: {
         id: 1,
-        spotId: 3,
-        ownerId: 1,
-        guestId: 2,
-        startDate: 2 / 20 / 2019,
-        endDate: 2 / 23 / 2019,
-        numGuests: 2
+        spot_id: 2,
+        owner_id: 125,
+        guest_id: 2,
+        num_guest: 4
+        start_date: 7 / 20 / 2019,
+        end_date: 7 / 23 / 2019,
       },
       2: {
         id: 2,
-        spotId: 2,
-        ownerId: 2,
-        guestId: 3,
-        startDate: 3 / 20 / 2019,
-        endDate: 3 / 29 / 2019,
-        numGuests: 15
+        spot_id: 1,
+        owner_id: 1,
+        guest_id: 2,
+        num_guest: 3
+        start_date: 6 / 20 / 2019,
+        end_date: 6 / 23 / 2019,
       },
       3: {
         id: 3,
-        spotId: 5,
-        ownerId: 4,
-        guestId: 6,
-        startDate: 4 / 2 / 2019,
-        endDate: 5 / 2 / 2019,
-        numGuests: 2
+        spot_id: 3,
+        owner_id: 15,
+        guest_id: 25,
+        num_guest: 10
+        start_date: 9 / 20 / 2019,
+        end_date: 9 / 23 / 2019,
       },
     },
 
     reviews: {
       1: {
         id: 1,
-        spotId: 1,
-        authorId: 2,
+        spot_id: 1,
+        user_id: 2,
+        body: "awesome place to stay!"
         ratings: 5,
-        body: "CHEESE!"
       }
     },
 
-    ui: {
-      showModal: ture/false,
-      loading: true/false,
-    },
 
     errors: {
       login: ["Cannot Find User", "Incorrect password. Try again."],
-      dateForm: ["End Date must be after Start Date."]
     },
 
-    session: { currentUserId: 3 },
+    session: { currentUserId: 2 },
   }
 }
