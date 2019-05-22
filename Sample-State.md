@@ -123,4 +123,4 @@
 
     session: { currentUserId: 2 },
   }
-}}
+
