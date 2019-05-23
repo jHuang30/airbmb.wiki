@@ -1,37 +1,37 @@
-
+{
   entities: {
-    users: {
-      1: {
-        id: 1,
-        email: "johnsmith@gmail.com",
-        fname: "John",
-        lname: "Smith",
+      users: {
+        1: {
+          id: 1,
+          email: "johnsmith@gmail.com",
+          fname: "John",
+          lname: "Smith",
+        },
+        2: {
+          id: 2,
+          email: "lilyhigden@gmail.com",
+          fname: "Lily",
+          lname: "Higden",
+        },
+        3: {
+          id: 3,
+          email: "kellyjohnson12@gmail.com",
+          fname: "Kelly",
+          lname: "Johnson",
+       },
+        4: {
+          id: 4,
+          email: "someone@gmail.com",
+          fname: "Some",
+          lname: "One",
+        },
+        5: {
+          id: 5,
+          email: "jsoisan80@gmail.com",
+          fname: "Jaden",
+          lname: "Soisan",
+        },
       },
-      2: {
-        id: 2,
-        email: "lilyhigden@gmail.com",
-        fname: "Lily",
-        lname: "Higden",
-      },
-      3: {
-        id: 3,
-        email: "kellyjohnson12@gmail.com",
-        fname: "Kelly",
-        lname: "Johnson",
-      },
-      4: {
-        id: 4,
-        email: "someone@gmail.com",
-        fname: "Some",
-        lname: "One",
-      },
-      5: {
-        id: 5,
-        email: "jsoisan80@gmail.com",
-        fname: "Jaden",
-        lname: "Soisan",
-      },
-    },
 
 
     spots: {
