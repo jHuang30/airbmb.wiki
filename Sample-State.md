@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     users: {
@@ -39,8 +40,8 @@
         title: "Home, sweet home",
         host_id : 10,
         price: 130,
-        lat: 123.45
-        long: 234.56
+        lat: 123.45,
+        long: 234.56,
         description: "Perfect location, near train station, quiet, breakfast provided",
         address: "123 broadway, New York, NY, 100011",
         num_bedrooms: 1,
@@ -54,8 +55,7 @@
         price: 258,
         lat: 55489,
         long: 5659,
-        description: "The Joshua Tree House is a two bed two bath 1949 hacienda located 10 minutes from the west 
-        entrance of Joshua Tree National Park in Joshua Tree, CA. ",
+        description: "The Joshua Tree House is a two bed two bath 1949 hacienda located 10 minutes from the west entrance of Joshua Tree National Park in Joshua Tree, CA. ",
         address: "1502, 5th St, Twentynine Palms, CA 92278",
         num_bedrooms: 2,
         num_beds: 4,
@@ -68,8 +68,7 @@
         price: 120,
         lat: 35.659,
         long: 5698.56,
-        description: "You will be ask to leave if any of the activities listed above happen.
-         I LIVE NEXT DOOR AND SECURITY WILL LET ME KNOW RIGHT AWAY. ",
+        description: "You will be ask to leave if any of the activities listed above happen.I LIVE NEXT DOOR AND SECURITY WILL LET ME KNOW RIGHT AWAY. ",
         address: "418 S Spring St, Los Angeles, CA 90013",
         num_bedrooms: 3,
         num_beds: 7,
@@ -83,7 +82,7 @@
         spot_id: 2,
         owner_id: 125,
         guest_id: 2,
-        num_guest: 4
+        num_guest: 4,
         start_date: 7 / 20 / 2019,
         end_date: 7 / 23 / 2019,
       },
@@ -92,7 +91,7 @@
         spot_id: 1,
         owner_id: 1,
         guest_id: 2,
-        num_guest: 3
+        num_guest: 3,
         start_date: 6 / 20 / 2019,
         end_date: 6 / 23 / 2019,
       },
@@ -101,7 +100,7 @@
         spot_id: 3,
         owner_id: 15,
         guest_id: 25,
-        num_guest: 10
+        num_guest: 10,
         start_date: 9 / 20 / 2019,
         end_date: 9 / 23 / 2019,
       },
@@ -112,9 +111,9 @@
         id: 1,
         spot_id: 1,
         user_id: 2,
-        body: "awesome place to stay!"
+        body: "awesome place to stay!",
         ratings: 5,
-      }
+      },
     },
 
     ui: {
@@ -129,3 +128,4 @@
     session: { currentUserId: 3 },
   }
 }
+```
