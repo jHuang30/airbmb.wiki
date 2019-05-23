@@ -1,38 +1,37 @@
 {
   entities: {
-      users: {
-        1: {
-          id: 1,
-          email: "johnsmith@gmail.com",
-          fname: "John",
-          lname: "Smith",
-        },
-        2: {
-          id: 2,
-          email: "lilyhigden@gmail.com",
-          fname: "Lily",
-          lname: "Higden",
-        },
-        3: {
-          id: 3,
-          email: "kellyjohnson12@gmail.com",
-          fname: "Kelly",
-          lname: "Johnson",
-       },
-        4: {
-          id: 4,
-          email: "someone@gmail.com",
-          fname: "Some",
-          lname: "One",
-        },
-        5: {
-          id: 5,
-          email: "jsoisan80@gmail.com",
-          fname: "Jaden",
-          lname: "Soisan",
-        },
+    users: {
+      1: {
+        id: 1,
+        email: "johnsmith@gmail.com",
+        fname: "John",
+        lname: "Smith",
       },
-
+      2: {
+        id: 2,
+        email: "lilyhigden@gmail.com",
+        fname: "Lily",
+        lname: "Higden",
+      },
+      3: {
+        id: 3,
+        email: "kellyjohnson12@gmail.com",
+        fname: "Kelly",
+        lname: "Johnson",
+    },
+      4: {
+        id: 4,
+        email: "someone@gmail.com",
+        fname: "Some",
+        lname: "One",
+      },
+      5: {
+        id: 5,
+        email: "jsoisan80@gmail.com",
+        fname: "Jaden",
+        lname: "Soisan",
+      },
+    },
 
     spots: {
       1: {
@@ -78,7 +77,6 @@
       },
     },
 
-      
     bookings: {
       1: {
         id: 1,
@@ -109,7 +107,6 @@
       },
     },
 
-
     reviews: {
       1: {
         id: 1,
@@ -120,12 +117,15 @@
       }
     },
 
+    ui: {
+      showModal: ture/false,
+      loading: true/false,
+    },
 
     errors: {
       login: ["Cannot Find User", "Incorrect password. Try again."],
     },
 
-    session: { currentUserId: 2 },
+    session: { currentUserId: 3 },
   }
 }
-
