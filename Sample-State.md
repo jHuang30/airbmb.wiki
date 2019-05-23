@@ -31,6 +31,7 @@
         fname: "Jaden",
         lname: "Soisan",
       },
+    },
 
     spots: {
       1: {
@@ -74,6 +75,7 @@
         num_beds: 7,
         num_guest: 14,
       },
+    },
       
     bookings: {
       1: {
@@ -122,4 +124,5 @@
 
     session: { currentUserId: 2 },
   }
+}
 
