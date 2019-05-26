@@ -28,12 +28,11 @@
 |address|text|not null|
 |num_bedrooms|integer|not null|
 |num_beds|integer|not null|
-|num_guest|integer|not null|
+|num_guests|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|  
 
 * `host_id` refers to `users`  
-* `icon_url` defaults to first letter of `name`
 
 ## Bookings
 |Column|Type|Details|
