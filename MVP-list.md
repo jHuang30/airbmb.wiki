@@ -26,5 +26,4 @@
 * Signed in user can review after confirmed end date
 * Star from 1 to 5
 
-### 7. Reviews (06/03/19, 2 day)
-* Production README
+### 7. Production README
