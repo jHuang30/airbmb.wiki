@@ -7,7 +7,7 @@
 * Users can't use certain features without logging in 
 
 
-### 3. Sposts  (05/31/19, 2 days)
+### 3. Spots  (05/31/19, 2 days)
 * showing the listings
 * display photos and amenity details
 
@@ -26,3 +26,5 @@
 * Signed in user can review after confirmed end date
 * Star from 1 to 5
 
+### 7. Reviews (06/03/19, 2 day)
+* Production README
