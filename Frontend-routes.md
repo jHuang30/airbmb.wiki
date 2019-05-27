@@ -15,11 +15,11 @@ Our components are organized as follows:
 
 + `/users/:userId/bookings`
   + `BookingsIndex`
-   + `BookingIndexItem`
+    + `BookingIndexItem`
 
 + `/spots`
   + `SpotsIndex` 
-   + `SpotsIndexItem`
+    + `SpotsIndexItem`
 
 + `/spots/new`
   + `SpotsForm`
@@ -27,7 +27,7 @@ Our components are organized as follows:
 + `/spots/:id`
   + `SpotComponent`
     + `ReviewsIndex`
-     +`ReviewsIndexItem`
+      + `ReviewsIndexItem`
     + `BookingRequest`
   + `MapComponent`
 
