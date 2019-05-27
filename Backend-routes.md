@@ -30,18 +30,18 @@
 ### `bookings`
 <!-- + `GET /api/bookings` - get all existing bookings  -->
 
-+ `POST /api/bookings` - create a new booking
++ `POST /api/spots/:id/bookings` - create a new booking
 
 + `PATCH /api/bookings/:id` - edit a booking 
 
 + `DELETE /api/bookings/:id` - remove a booking
 
 ### `reviews`
-+ `GET /api/reviews` - return all reviews
++ `GET /api/spots/:id/reviews` - return all reviews
 
-+ `POST /api/reviews` - create a new review
++ `POST /api/spots/:id/reviews` - create a new review
 
-+ `PATCH /api/reviews/:id`- edit a review
++ `PATCH /api/spots/:id/reviews/:id`- edit a review
 
-+ `DELETE /api/reviews/:id` - remove a review
++ `DELETE /api/spots/:id/reviews/:id` - remove a review
 
