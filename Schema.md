@@ -83,5 +83,5 @@
 |updated_at|datetime|not null| 
 
 * `amenity_id` refers to `Amenities`
-* `spot_id` refers to `spot`
+* `spot_id` refers to `Spot`
 
