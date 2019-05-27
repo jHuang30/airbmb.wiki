@@ -13,14 +13,13 @@ Our components are organized as follows:
   + `splash`  
     + `search form` <!--  need this one?  -->
 
-+ `/users/:userId`
-  + `ProfileComponent`
-
 + `/users/:userId/bookings`
   + `BookingsIndex`
+   + `BookingIndexItem`
 
 + `/spots`
   + `SpotsIndex` 
+   + `SpotsIndexItem`
 
 + `/spots/new`
   + `SpotsForm`
@@ -28,7 +27,9 @@ Our components are organized as follows:
 + `/spots/:id`
   + `SpotComponent`
     + `ReviewsIndex`
+     +`ReviewsIndexItem`
     + `BookingRequest`
+  + `MapComponent`
 
 + `/spots/:id/edit`
   + `SpotForm`
