@@ -65,8 +65,23 @@
 * `spot_id` refers to `spot`
 * `user_id` refers to `user`
 
+## Amenities
+|Column|Type|Details|
+|---|:-:|---|
+|id|integer|not null, primary key|
+|name|string|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null| 
 
+## Amenities_Spots
+|Column|Type|Details|
+|---|:-:|---|
+|id|integer|not null, primary key|
+|amenity_id|integer|not null, indexed, foreign key|
+|spot_id|integer|not null, indexed, foreign key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null| 
 
+* `amenity_id` refers to `Amenities`
+* `spot_id` refers to `spot`
 
-Reviews:
-spot_id, user_id, body, rating, 
