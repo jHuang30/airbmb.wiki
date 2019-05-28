@@ -39,8 +39,7 @@
 |---|:-:|---|
 |id|integer|not null, primary key|
 |spot_id|integer|not null, foreign key|
-|owner_id|integer|not null, foreign key|
-|guest_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key|
 |num_guest|integer|not null|
 |start_date|datetime|not null |
 |end_date|datetime|not null |
