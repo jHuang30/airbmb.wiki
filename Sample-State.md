@@ -7,30 +7,35 @@
         email: "johnsmith@gmail.com",
         fname: "John",
         lname: "Smith",
+        booking: [1, 5]
       },
       2: {
         id: 2,
         email: "lilyhigden@gmail.com",
         fname: "Lily",
         lname: "Higden",
+        booking: [12]
       },
       3: {
         id: 3,
         email: "kellyjohnson12@gmail.com",
         fname: "Kelly",
         lname: "Johnson",
+        booking: [7, 32]
     },
       4: {
         id: 4,
         email: "someone@gmail.com",
         fname: "Some",
         lname: "One",
+        booking: [17, 33]
       },
       5: {
         id: 5,
         email: "jsoisan80@gmail.com",
         fname: "Jaden",
         lname: "Soisan",
+        booking: [9, 22]
       },
     },
 
@@ -47,6 +52,7 @@
         num_bedrooms: 1,
         num_beds: 2,
         num_guest: 4,
+        amenities: [1, 2, 7,9],
       },
       2: {
         id: 2,
@@ -60,6 +66,7 @@
         num_bedrooms: 2,
         num_beds: 4,
         num_guest: 8,
+        amenities: [1, 2, 8],
       },
       3: {
         id: 3,
@@ -73,7 +80,21 @@
         num_bedrooms: 3,
         num_beds: 7,
         num_guest: 14,
+        amenities: [5, 7, 8, 9],
       },
+    },
+
+    amenities: {
+      1: {
+        id: 1,
+        name: "dryer",
+        spots: [1, 3]
+      },
+      5: {
+        id: 5,
+        name: "kitchen",
+        spots: [3, 5, 16]
+      }
     },
 
     bookings: {
