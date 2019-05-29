@@ -9,7 +9,6 @@
 ### `users`
 + `POST /api/users` - sign up
 
-+ `POST /api/users/:id` - profile
 
 ### `session`
 + `POST /api/session` - log in
