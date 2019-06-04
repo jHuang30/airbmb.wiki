@@ -101,8 +101,7 @@
       1: {
         id: 1,
         spot_id: 2,
-        owner_id: 125,
-        guest_id: 2,
+        user_id: 125,
         num_guest: 4,
         start_date: 7 / 20 / 2019,
         end_date: 7 / 23 / 2019,
@@ -110,8 +109,7 @@
       2: {
         id: 2,
         spot_id: 1,
-        owner_id: 1,
-        guest_id: 2,
+        user_id: 1,
         num_guest: 3,
         start_date: 6 / 20 / 2019,
         end_date: 6 / 23 / 2019,
@@ -119,8 +117,7 @@
       3: {
         id: 3,
         spot_id: 3,
-        owner_id: 15,
-        guest_id: 25,
+        user_id: 25,
         num_guest: 10,
         start_date: 9 / 20 / 2019,
         end_date: 9 / 23 / 2019,
